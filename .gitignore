@@ -1,0 +1,36 @@
+# Ignore virtual environment
+.venv/
+venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore environment & config files
+.env
+*.env
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore notebooks checkpoints
+.ipynb_checkpoints/
+
+# Ignore logs & temp files
+*.log
+*.tmp
+
+# Ignore build & dist folders
+build/
+dist/
+*.egg-info/
+
+# Only keep requirements.txt
+# (No need to explicitly whitelist it, since you’ll commit it)
